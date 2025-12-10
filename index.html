@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH CONTAINER -->
+<div id="auth-box">
+
+    <!-- Register -->
+    <div id="registerBox">
+        <h2>Register</h2>
+        <input type="text" id="regName" placeholder="FUll Name">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPass" placeholder="Password">
+        <button onclick="register()">Register</button>
+        <p>Already have an account? <span onclick="showLogin()">Login</span></p>
+    </div>
+
+    <!-- Login -->
+    <div id="loginBox" style="display:none;">
+        <h2>Login</h2>
+        <input type="email" id="logEmail" placeholder="Email">
+        <input type="password" id="logPass" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p>Don't have an account? <span onclick="showRegister()">Register</span></p>
+    </div>
+</div>
+
+
+
+<!-- TASK MANAGER -->
+<div id="taskManager" style="display:none;">
+
+    <button id="logoutBtn" onclick="logout()">Logout</button>
+
+    <h1 id="task">Task Manager</h1>
+
+    <div id="taskContainer">
+
+        <div id="pendingSection">
+            <h2>Pending Tasks</h2>
+            <div id="pendingList"></div>
+        </div>
+
+        <div id="completedSection">
+            <h2>Completed Tasks</h2>
+            <div id="completedList"></div>
+        </div>
+
+    </div>
+
+    <!-- Add Task Button
+    <button id="addTaskBtn" onclick="openTaskForm()">+ Add Task</button> -->
+
+    <!-- Add/Edit Task Form -->
+    <div id="taskForm" style="display:none;">
+        <h3>Add / Edit Task</h3>
+
+        <input type="text" id="taskTitle" placeholder="Task Title">
+        <textarea id="taskDesc" placeholder="Task Description"></textarea>
+
+        <button onclick="saveTask()">Save</button>
+        <button onclick="closeTaskForm()">Cancel</button>
+    </div>
+    <div id="Butt">
+        <!--Add Task Button -->
+        <button id="addTaskBtn" onclick="openTaskForm()">+ Add Task</button>
+    </div>
+    
+     <!-- <button id="addTaskBtn" >+ Add Task </button> -->
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
